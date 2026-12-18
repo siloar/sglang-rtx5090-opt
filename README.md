@@ -17,7 +17,7 @@
   <a href="#upstream-prs-vs-original-engineering">Upstream PRs vs Original Work</a> ·
   <a href="#rtx-5090-d-quickstart">Quickstart</a> ·
   <a href="#contributors">Contributors</a> ·
-  <a href="https://github.com/adkeb/sglang-rtx5090-opt/compare/upstream-pr55182...main">Full Diff vs Upstream</a> ·
+  <a href="https://github.com/siloar/sglang-rtx5090-opt/compare/upstream-pr55182...main">Full Diff vs Upstream</a> ·
   <a href="#sglangtop">Upstream SGLang Docs</a>
 </p>
 
@@ -128,7 +128,7 @@ python scripts/rtx5090_qwen4/bench_gate.py --tag my_run --quick
 
 ## Contributors
 
-- **[@adkeb](https://github.com/adkeb)**
+- **[@siloar](https://github.com/siloar)**
 - **[@Aiziyou918](https://github.com/Aiziyou918)** (`james.he918@gmail.com`)
 
 Built on top of upstream [`sgl-project/sglang`](https://github.com/sgl-project/sglang) PR `#55182` and the upstream community PRs explicitly credited above.
